@@ -2,6 +2,8 @@
 
 # Muhammad Fahad
 
+[![CI](https://github.com/MuhammadFahad-offcl/Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/MuhammadFahad-offcl/Portfolio/actions/workflows/ci.yml)
+
 **AI Automation & Agentic AI Specialist** · Founder of VoxFlow · BSCS @ UMT
 
 Personal portfolio showcasing my work in AI agents, n8n automation workflows, and modern web development.
