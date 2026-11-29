@@ -6,7 +6,7 @@
 
 Personal portfolio showcasing my work in AI agents, n8n automation workflows, and modern web development.
 
-[![Live Site](https://img.shields.io/badge/Live_Site-portfolio--fahad--offcl.vercel.app-111153?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-fahad-offcl.vercel.app)
+[![Live Site](https://img.shields.io/badge/Live_Site-muhammadfahad.vercel.app-111153?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammadfahad.vercel.app)
 [![Resume](https://img.shields.io/badge/Resume-Download_PDF-2c47b7?style=for-the-badge&logo=readdotcv&logoColor=white)](public/Muhammad_Fahad_Resume.pdf)
 
 [![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)](https://react.dev)
